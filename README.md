@@ -1,5 +1,7 @@
 # Luiz Santos — QA Engineer & SDET Portfolio
 
+**[Manual operacional / Operations handbook](docs/OPERATIONS.md)** — contas, responsabilidades, processos, execução, validação e recuperação.
+
 **English** · [Português (Brasil)](README.pt-BR.md)
 
 ![GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-181717) ![HTML](https://img.shields.io/badge/HTML5-E34F26) ![CSS](https://img.shields.io/badge/CSS3-1572B6) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E)
